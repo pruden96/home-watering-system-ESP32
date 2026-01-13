@@ -19,8 +19,8 @@ IrrigationSystem irrigation(PUMP_PIN, V1_PIN, V2_PIN, V3_PIN);
 
 
 // ===== CONFIGURACIÓN WiFi =====
-const char* ssid = "PRULAND_Wi-Fi5";
-const char* password = "Huminta24";
+const char* ssid = "YOUR_WIFI_SSID";
+const char* password = "YOUR_WIFI_PASSWORD";
 
 // ===== CREACIÓN DEL SERVIDOR =====
 WebServer server(80);
